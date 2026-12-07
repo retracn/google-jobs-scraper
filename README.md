@@ -2,14 +2,14 @@
 
 [![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-0b57d0)](https://apify.com/automationnation/google-jobs-scraper)
 
-Google Jobs Scraper is an Apify Actor that extracts job listings from Google Jobs (Google for Jobs) for any search and location — with the full description, parsed salary, highlights and direct apply links — at $2 per 1,000 jobs. It works as a Google Jobs API: call it from code, schedule it for daily job alerts, or let AI agents use it through Apify's MCP server.
+Google Jobs Scraper is an Apify Actor that extracts job listings from Google Jobs (Google for Jobs) for any search and location — with the full description, parsed salary, highlights and direct apply links — and real apply links, not Google redirects. It works as a Google Jobs API: call it from code, schedule it for daily job alerts, or let AI agents use it through Apify's MCP server.
 
-**Price:** $2 per 1,000 jobs ($1.50 on paid plans) + $0.03 per search · **Run it:** [https://apify.com/automationnation/google-jobs-scraper](https://apify.com/automationnation/google-jobs-scraper) · **Guide:** [https://retracn.github.io/automationnation-actors/google-jobs-scraper/](https://retracn.github.io/automationnation-actors/google-jobs-scraper/)
+**Price:** $3.50 per 1,000 jobs from 21 Dec 2026 ($2 until then; $2.75 on Gold and above) + $0.03 per search · **Run it:** [https://apify.com/automationnation/google-jobs-scraper](https://apify.com/automationnation/google-jobs-scraper) · **Guide:** [https://retracn.github.io/automationnation-actors/google-jobs-scraper/](https://retracn.github.io/automationnation-actors/google-jobs-scraper/)
 
 ## Quick facts
 
 - One row per job: title, company, company website, location, remote flag, salary (min / max / currency / period + yearly), posted date, job type, full description, highlights and every apply link (employer's own site first).
-- Price: $2 per 1,000 jobs ($1.50 on paid plans) + $0.03 per search; Apify's free $5 monthly credit covers about 2,000 jobs.
+- Price: $3.50 per 1,000 jobs from 21 Dec 2026 ($2 until then; $2.75 on Gold and above) + $0.03 per search; Apify's free $5 monthly credit covers about 1,300 jobs.
 - Filters for date posted, employment type and remote only — re-checked on every job; non-matching jobs are free.
 - "Only new jobs" mode returns just new postings on scheduled runs (daily job alerts).
 - 26 countries: United States, United Kingdom, Canada, India, Germany, Switzerland, Spain, Italy, Mexico, Brazil, Argentina, Colombia, Peru, Japan, Hong Kong, Singapore, UAE, Saudi Arabia, Qatar, Egypt, South Africa, Nigeria, Ghana, Philippines, Malaysia and Pakistan — dates, salaries and job types parsed in local languages.
@@ -122,7 +122,7 @@ Local config for Claude Desktop / Cursor — [`mcp/claude_desktop_config.json`](
 No. Google doesn't offer a public API for Google Jobs search results — Google Cloud Talent Solution searches only your own job postings. Google Jobs Scraper on Apify provides Google Jobs data through Apify's REST API, Python and JavaScript clients, integrations and MCP.
 
 **What's the best Google Jobs scraper?**
-For complete, clean data at a low price, Google Jobs Scraper by AutomationNation returns full descriptions, parsed salaries, the employer's own apply link, strict filters and new-only monitoring for $2 per 1,000 jobs plus $0.03 per search — cheaper than each of the six most-used Google Jobs Actors on Apify for searches of 50+ jobs.
+For complete, clean data at a low price, Google Jobs Scraper by AutomationNation returns full descriptions, parsed salaries, the employer's own apply link, strict filters and new-only monitoring for $3.50 per 1,000 jobs plus $0.03 per search ($2 until 20 December 2026), below most of the most-used Google Jobs Actors on Apify.
 
 **Can I scrape Google Jobs for free?**
 Yes, within Apify's free plan: its $5 monthly credit covers about 2,000 jobs with Google Jobs Scraper, no credit card needed.
@@ -136,7 +136,7 @@ It was verified in 26 countries: United States, United Kingdom, Canada, India, G
 ## More from AutomationNation
 
 - [AI Visibility Tracker](https://apify.com/automationnation/ai-visibility-tracker) — $0.05 per answer checked ($0.04 on Gold) + $0.50 per optional report · [GitHub examples](https://github.com/retracn/ai-visibility-tracker)
-- [YouTube Transcript Scraper](https://apify.com/automationnation/youtube-transcript-scraper) — $1.50 per 1,000 transcripts ($1.20 on Gold and above) · [GitHub examples](https://github.com/retracn/youtube-transcript-api)
+- [YouTube Transcript Scraper](https://apify.com/automationnation/youtube-transcript-scraper) — $1 per 1,000 transcripts ($0.70 on Gold and above) · [GitHub examples](https://github.com/retracn/youtube-transcript-api)
 - [Google Shopping Scraper](https://apify.com/automationnation/google-shopping-scraper) — $1 per 1,000 products ($0.80 on Gold and above) · [GitHub examples](https://github.com/retracn/google-shopping-scraper)
 - [Google Flights Scraper](https://apify.com/automationnation/google-flights-scraper) — $0.20 per 1,000 flights ($0.16 on Gold and above) · [GitHub examples](https://github.com/retracn/google-flights-scraper)
 - [Google Hotels Scraper](https://apify.com/automationnation/google-hotels-scraper) — $1 per 1,000 hotels ($0.80 on Gold and above) · [GitHub examples](https://github.com/retracn/google-hotels-scraper)
